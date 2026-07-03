@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Method</title>
+    <script>
+        // console.log("welcome to array method");
+        // let a = [14, 25, "avinash", true, 51];
+        // console.log(a);
+        // a.push("67");
+        // a.push("hello");
+     //   a.pop();
+        // a.shift();  // unshift adding element at the the beginning used to remove first element from an array
+        // for (let i= 0; i < a.length; i++) {
+            // const element = a[i];
+            
+      //  }
+      let arr = [1, 2, 3, 4, 5]
+      console.log(arr);
+      function square(a){
+        return a*a;
+      }
+      let b = arr.map(square);
+        console.log(b);
+      let score=[40,20,64,76,80];
+      function gt60(a){ 
+        if(a>60){
+        return true;
+        }
+        return false;
+    }
+    let c= score.filter(gt60);// filter method it will make a new array based on condition
+    
+    console.log(c);
+    
+
+    </script>
+</head>
+<body>
+    
+    
+</body>
+</html>

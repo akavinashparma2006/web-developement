@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro_event</title>
+</head>
+
+<body>
+    <div class="class container">
+        <div id="box" class="class">box1</div>
+        <div class="class">box2</div>
+        <div class="class">box3</div>
+    </div>
+    <input id="input" type="text">
+    <span id="firstspan">I am a span</span>
+    <form id="form">
+    <input  type="submit">
+    </form>
+
+</body>
+<script>
+    const firstspan = document.getElementById("firstspan");
+
+
+    firstspan.addEventListener('click', () => {
+        alert('hey how are you!');
+    });
+    const input = document.getElementById("input");
+    input.addEventListener('keyup', (event) => {
+        alert("key pressed")
+        console.log(event);
+
+    });
+
+    const box = document.getElementById('box');
+    box.addEventListener('mouseover', () => {
+        box.style.backgroundColor = 'blue';
+    });
+    box.addEventListener('mouseout', () => {
+        box.style.backgroundColor = '';
+    });
+
+
+    const form = document.getElementById("form");
+
+    form.addEventListener("submit", (event) => {
+        event.preventDefault(); // stop page reload
+        alert("form submitted");
+    });
+
+
+</script>
+
+</html>

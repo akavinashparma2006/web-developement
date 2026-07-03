@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INNER HTML AND VALUE ></title>
+</head>
+<body>
+    <div class ="container">
+        <div id="welcome"> WELCOME TO MY FORM</div>
+        <form action ="">
+            <input type="text" id ="username" value ="john doe">
+            <input id ="submit " type ="submit" value ="submit">
+        </form>
+
+        </div>
+        <script>
+            const welcome =document.getElementById("welcome");
+            // console.log(welcome)
+            // welcome.innerHTML = "HELLO USER, WELCOME TO THE SITE!";
+            // welcome.textContent="fill this form to continue"
+             const input =document.getElementById("username")
+             input.value ="AVINASH IS A GOOD BOY"
+             console.log(input.value)
+             welcome.style.backgroundColor ="blue"
+
+        </script>
+    
+</body>
+</html> 

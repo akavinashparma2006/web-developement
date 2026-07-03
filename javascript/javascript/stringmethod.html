@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>string method</title>
+    <script>
+        console.log("welcome to string methods");
+        let str = "Hello, World!";
+        console.log(str.length); // Length of the string
+        console.log(str.toUpperCase()); // Convert to uppercase
+        console.log(str.toLowerCase()); // Convert to lowercase
+        console.log(str.indexOf("World")); // Find index of substring
+        console.log(str.slice(0, 5)); // Extract substring
+        console.log(str.replace("World", "JavaScript")); // Replace substring
+        // orignal string is not changed because strings are immutable in JavaScript
+        console.log(str.includes("Hello")); // Check if substring exists
+        let msg = "apple apple apple";
+          console.log(msg.replace(/apple/g, "banana")); // "banana banana banana"
+
+
+
+    </script>
+</head>
+<body>
+    string methods
+</body>
+</html>

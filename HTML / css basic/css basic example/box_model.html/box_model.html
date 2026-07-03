@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOX MODEL</title>
+
+
+
+    <style>
+        /*#span1{
+    height: 23px; inline element cannot have height fixed and width
+    width: 100px;
+    }*/
+        #div1 {
+            height: 200px;
+            width: 300px;
+            border: 10px solid black;
+            padding: 20px;
+            margin: 30px;
+            background-color: rgb(255, 148, 136);
+            /*margin-top: 69px;*/
+            box-sizing: border-box;
+
+            /* content-box is default value */
+            
+
+        }
+        .card{
+                width: 100px;
+                padding: 120px;
+                border: 40px solid black;
+                box-sizing: content-box;
+            }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>box model</h1>
+        <div class="card"> card</div>
+
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic accusamus error repellat illo expedita ab iste
+            deleniti nihil aspernatur assumenda! Ab aut tenetur et quo, atque repudiandae voluptatem eum. Explicabo!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Est molestiae inventore ullam possimus voluptates
+            ad, eveniet provident blanditiis voluptate fugit optio in nemo nostrum? Totam exercitationem recusandae
+            perferendis dict nobis.</p>
+        <span> span 1</span>
+        <span> span 2</span>
+        <div id="div1">
+            div 1
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transition</title>
+    <style>
+        .container{
+            
+            background-color: rgb(190, 12, 12);
+    
+        }
+        .box{
+            width:45px;
+            height:52px;
+            background-color:rgb(91, 91, 91);
+            margin:3px;
+            /*transition: width 0.5s ease;*/
+            animation: avinash-dance 2.5s ease  0.5s 3 normal ;}
+            @keyframes avinash-dance{ 
+                from {
+                    width:45px;
+                }to {
+                    width:45vw;
+            }
+           
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">box1</div>
+        <div class="box">box2</div>
+        <div class="box">box3</div>
+        <div class="box">box4</div>
+        <div class="box">box5</div>
+    </div>
+    
+</body>
+</html>

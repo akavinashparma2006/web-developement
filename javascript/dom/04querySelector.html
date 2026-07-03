@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.black{
+    background-image: linear-gradient(to right, rgb(197, 69, 69) , rgb(57, 182, 210));
+    color: white;
+    padding: 10px;
+    margin: 5px;
+}
+</style>
+
+<body>
+    <div class="container">
+        <div id="box1" class="box">box1</div>
+        <div class="box">box2</div>
+        <div class="box">box3</div>
+        <button onclick="magic()">do the magic</button>
+    </div>
+    
+    <script>
+        function magic() {
+            let elems = document.querySelectorAll("div"); // <- correct!
+            for (let element of elems) {
+               element.classList.add("black");
+            }
+        }
+    </script>
+    
+
+</body>
+
+</html>

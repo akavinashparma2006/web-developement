@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>attributes and class</title>
+</head>
+<style>
+    .harry{
+        background-color: tomato;
+        color: blue;
+        border: 2px solid rgb(29, 0, 250);
+        padding: 24px;
+    }
+    .blue{
+        padding: 30px;
+        background-color: blue;
+        }
+</style>
+<body>
+    <div class="container">
+        <div id="welcome">WELCOME TO MY FORM</div>
+        <form action="">
+            <input type="text" id="username" value="john doe">
+            <input id="submit" type="submit" value="submit">
+        </form>
+    </div>
+    
+    <div class="container">
+        <img id="image" src="o1.jpeg" alt="temple">
+        <button id="btn" onclick="func1()">add blue</button>
+    </div>
+    
+    <script>
+        const img = document.getElementById("image");
+        const btn = document.getElementById("btn");
+    
+        img.setAttribute("alt", "chadi devi temple");
+        img.classList.add("harry");
+    
+        function func1() {
+            img.classList.toggle("blue");
+    
+            if (img.classList.contains("blue")) {
+                btn.innerText = "remove blue";
+            } else {
+                btn.innerText = "add blue";
+            }
+        }
+    </script>
+    
+    
+</body>
+</html> 
